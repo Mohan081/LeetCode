@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Mohan081/LeetCode/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/Mohan081/LeetCode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Mohan081/LeetCode/tree/master/0509-fibonacci-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Mohan081/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
