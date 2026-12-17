@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Mohan081/LeetCode/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/Mohan081/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Mohan081/LeetCode/tree/master/0509-fibonacci-number) |
+| [1903-largest-odd-number-in-string](https://github.com/Mohan081/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Mohan081/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Bit Manipulation
 |  |
@@ -57,4 +58,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/Mohan081/LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Mohan081/LeetCode/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/Mohan081/LeetCode/tree/master/1903-largest-odd-number-in-string) |
+## Greedy
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/Mohan081/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
